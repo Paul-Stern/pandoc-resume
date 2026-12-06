@@ -47,16 +47,16 @@ header-includes: |
 ## Проекты
 
 - 2024--2026 Проекты:
-    - Full-stack web app: Go, RESTful API client, HTTP-server, Go-templates, Bootstrap. 2024 г.
     - Back-end RESTful server: Go, Echo framework (web), Firebird SQL, JSON. 2025--2026.
     - Администрирование веб-сайта, веб-сервисов и СУБД: Docker (Podman), PHP, Nginx, MySQL, RESTful API server, Firebird RDBMS. 2025--наст. время.
+    - Full-stack web app: Go, RESTful API client, HTTP-server, Go-templates, Bootstrap. 2024 г.
 
 # Квалификация
 - 2026--наст. время. АНО «Школа 21».
 - 2026 г. Повышение квалификации. «Основы системного программирования на языке Си в ОС Linux». ФГБОУ ВО «ЯГТУ»
 - 2022 г. Бакалавр. ЯГПУ им.&nbsp;К.&nbsp;Д.&nbsp;Ушинского
 
-# Проекты
+# Open-source
 - Mattermost: [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp) Серия PR по миграции на Generics
     - [PR #1](https://github.com/mattermost/mattermost/pull/25320)
     - [PR #2](https://github.com/mattermost/mattermost/pull/25338)
