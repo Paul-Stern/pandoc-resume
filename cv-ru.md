@@ -40,8 +40,6 @@ git, Go, C#, English, Docker/podman, RESTful API, RabbitMQ, async/await, Linux, 
 - 2026--наст. время. АНО «Школа 21».
 
 # Проекты
-![Mattermost: MVP Января 2024 (скриншот с сайта)](./assets/mvp-min.png)
-
 - Mattermost: [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp) Серия PR по миграции на Generics
     - [PR #1](https://github.com/mattermost/mattermost/pull/253200)
     - [PR #2](https://github.com/mattermost/mattermost/pull/25338)
@@ -50,8 +48,6 @@ git, Go, C#, English, Docker/podman, RESTful API, RabbitMQ, async/await, Linux, 
 - [Gitly PR](https://github.com/vlang/gitly/pull/283)
 - [Rclone PR](https://github.com/rclone/rclone/pull/7479)
 - [GH: Authored by Me](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc)
-
-![Мои PRs на ГитХабе](./assets/prs-min.png)
 
 # Интересы
 
