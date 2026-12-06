@@ -30,7 +30,7 @@ header-includes: |
 #### [Prime Technology](https://primetech.lv/)
 - 2025--2026 Back-end developer.
     - .NET, C#, RabbitMQ. Интегратор сообщений.
-    - Осуществил миграцию .NET Framework 4 --> .NET (Core) 9.
+    - Осуществил миграцию .NET Framework 4 (Windows) --> .NET (Core) 9 (cross-platform).
     - Обеспечил контейнеризацию сервиса (упаковка в docker).
     - Провел рефакторинг по миграции/модернизации RmqClient на async/await + event/subscription архитектуру.
     - Цель: снижение затрат на вычисления путем миграции с Windows на Linux/Docker
