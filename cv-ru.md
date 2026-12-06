@@ -27,6 +27,23 @@ header-includes: |
 - **Языки** Английский C1/B2
 
 # Опыт
+
+## Проекты
+
+#### 2025--2026
+- Back-end: RESTful server:
+    - Go, Echo framework (web), Firebird SQL, JSON.
+    - Спроектировал интерфейс обмена данными с сервисом.
+    - Создал пользовательские типы для локализации даты/времени при обработке JSON
+
+#### Администрирование веб-сайта, веб-сервисов и СУБД:
+- Docker (Podman), PHP, Nginx, MySQL, RESTful API server, Firebird RDBMS. 2025--наст. время.
+
+#### Full-stack web app:
+- Go, RESTful API client, HTTP-server, Go-templates, Bootstrap. 2024 г.
+
+## 
+
 #### [Prime Technology](https://primetech.lv/)
 - 2025--2026 Back-end developer.
     - .NET, C#, RabbitMQ. Интегратор сообщений.
@@ -43,13 +60,6 @@ header-includes: |
 
 #### Coddy/Language Adventure/Логос
 - 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
-
-## Проекты
-
-- 2024--2026 Проекты:
-    - Back-end RESTful server: Go, Echo framework (web), Firebird SQL, JSON. 2025--2026.
-    - Администрирование веб-сайта, веб-сервисов и СУБД: Docker (Podman), PHP, Nginx, MySQL, RESTful API server, Firebird RDBMS. 2025--наст. время.
-    - Full-stack web app: Go, RESTful API client, HTTP-server, Go-templates, Bootstrap. 2024 г.
 
 # Квалификация
 - 2026--наст. время. АНО «Школа 21».
