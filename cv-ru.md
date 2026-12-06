@@ -1,5 +1,5 @@
 ---
-title: "Павел Штерн — Backend developer"
+title: "Павел Штерн — Backend developer (Go / C#)"
 name: "Павел Геннадьевич Штерн"
 phone: "+7-980-661-68-42"
 # lang: ru-RU
@@ -23,16 +23,13 @@ header-includes: |
 git, Go, C#, English, Docker/podman, RESTful API, RabbitMQ, async/await, Linux, Bash, SQL
 
 # Опыт
-- 2017--2020 Преподаватель английского языка в Language Adventure. Ученики 15 лет и старше.
-- 2018--2021 Преподаватель JavaScript (базовый, продвинутый), курс «Этичный хакинг» (Python) для школьников. [Coddy Ярославль](https://yar.coddyschool.com/): ООО «Перспективные компьютерные технологии» .
-- 2019 Курс по Python для учеников старшей школы. НП РНОЦ «Логос»
-- 2021--2022 Full-stack developer: PHP, MySQL, PrestaShop CMS. Французский интернет-магазин сантехники: [Livea](https://www.livea.fr). Lobster Lab
-- 2022--2025 Преподаватель английского языка. ОАНО ДПО «СКАЕНГ»: [SkyEng](https://skyeng.ru/)
-- 2025--2026 Back-end developer. .NET, C#, RabbitMQ. Интегратор сообщений. Миграция .NET Framework 4 --> .NET (Core) 9. Контейнеризация сервиса (упаковка в docker). Миграция/модернизация RmqClient на async/await + event/subscription архитектуру. [Primetech](https://primetech.lv/).
 - 2024--2026 Проекты:
     - Full-stack web app: Go, RESTful API client, HTTP-server, Go-templates, Bootstrap. 2024 г.
     - Back-end RESTful server: Go, Echo framework (web), Firebird SQL, JSON. 2025--2026.
     - Администрирование веб-сайта, веб-сервисов и СУБД: Docker (Podman), PHP, Nginx, MySQL, RESTful API server, Firebird RDBMS. 2025--наст. время.
+- 2025--2026 Back-end developer. .NET, C#, RabbitMQ. Интегратор сообщений. Миграция .NET Framework 4 --> .NET (Core) 9. Контейнеризация сервиса (упаковка в docker). Миграция/модернизация RmqClient на async/await + event/subscription архитектуру. [Primetech](https://primetech.lv/).
+- 2021--2022 Full-stack developer: PHP, MySQL, PrestaShop CMS. Французский интернет-магазин сантехники: [Livea](https://www.livea.fr). Lobster Lab
+- 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
 
 # Квалификация
 - 2022 г. Бакалавр. Преподаватель истории и английского языка. ФГБОУ ВО «ЯГПУ им.&nbsp;К.&nbsp;Д.&nbsp;Ушинского»
