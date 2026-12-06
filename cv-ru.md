@@ -27,13 +27,16 @@ header-includes: |
 - **Языки** Английский C1/B2
 
 # Опыт
+- 2025--2026 Back-end developer. .NET, C#, RabbitMQ. Интегратор сообщений. Миграция .NET Framework 4 --> .NET (Core) 9. Контейнеризация сервиса (упаковка в docker). Миграция/модернизация RmqClient на async/await + event/subscription архитектуру. [Primetech](https://primetech.lv/).
+- 2021--2022 Full-stack developer: PHP, MySQL, PrestaShop CMS. Французский интернет-магазин сантехники: [Livea](https://www.livea.fr). Lobster Lab
+- 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
+
+## Проекты
+
 - 2024--2026 Проекты:
     - Full-stack web app: Go, RESTful API client, HTTP-server, Go-templates, Bootstrap. 2024 г.
     - Back-end RESTful server: Go, Echo framework (web), Firebird SQL, JSON. 2025--2026.
     - Администрирование веб-сайта, веб-сервисов и СУБД: Docker (Podman), PHP, Nginx, MySQL, RESTful API server, Firebird RDBMS. 2025--наст. время.
-- 2025--2026 Back-end developer. .NET, C#, RabbitMQ. Интегратор сообщений. Миграция .NET Framework 4 --> .NET (Core) 9. Контейнеризация сервиса (упаковка в docker). Миграция/модернизация RmqClient на async/await + event/subscription архитектуру. [Primetech](https://primetech.lv/).
-- 2021--2022 Full-stack developer: PHP, MySQL, PrestaShop CMS. Французский интернет-магазин сантехники: [Livea](https://www.livea.fr). Lobster Lab
-- 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
 
 # Квалификация
 - 2026--наст. время. АНО «Школа 21».
@@ -44,8 +47,7 @@ header-includes: |
 - Mattermost: [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp) Серия PR по миграции на Generics
     - [PR #1](https://github.com/mattermost/mattermost/pull/25320)
     - [PR #2](https://github.com/mattermost/mattermost/pull/25338)
-    - ...
-    - [PR #8](https://github.com/mattermost/mattermost/pull/25746)
+    - и т.д.
 - [Gitly PR](https://github.com/vlang/gitly/pull/283)
 - [Rclone PR](https://github.com/rclone/rclone/pull/7479)
 - [GH: Authored by Me](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc)
