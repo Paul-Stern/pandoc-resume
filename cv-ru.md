@@ -42,7 +42,7 @@ header-includes: |
 
 # Проекты
 - Mattermost: [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp) Серия PR по миграции на Generics
-    - [PR #1](https://github.com/mattermost/mattermost/pull/253200)
+    - [PR #1](https://github.com/mattermost/mattermost/pull/25320)
     - [PR #2](https://github.com/mattermost/mattermost/pull/25338)
     - ...
     - [PR #8](https://github.com/mattermost/mattermost/pull/25746)
