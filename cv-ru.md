@@ -20,15 +20,25 @@ header-includes: |
 
 ## Навыки
 
-- **Языки** Go, C#, Bash, SQL
-- **Backend** RESTful API, Echo, RabbitMQ, .NET, async/await, event/subscription, PHP
+- **Языки** Go, C#, Bash, SQL, PHP
+- **Backend** RESTful API, Echo, RabbitMQ, .NET, async/await, event/subscription
 - **Инфраструктура** Linux, Git, Docker/Podman, Nginx
 - **БД** Firebird, SQLite, SQL
 - **Языки** Английский C1/B2
 
 # Опыт
-- 2025--2026 Back-end developer. .NET, C#, RabbitMQ. Интегратор сообщений. Миграция .NET Framework 4 --> .NET (Core) 9. Контейнеризация сервиса (упаковка в docker). Миграция/модернизация RmqClient на async/await + event/subscription архитектуру. [Primetech](https://primetech.lv/).
-- 2021--2022 Full-stack developer: PHP, MySQL, PrestaShop CMS. Французский интернет-магазин сантехники: [Livea](https://www.livea.fr). Lobster Lab
+#### [Prime Technology](https://primetech.lv/)
+- 2025--2026 Back-end developer.
+    - .NET, C#, RabbitMQ. Интегратор сообщений.  - Осуществил миграцию .NET Framework 4 --> .NET (Core) 9.  - Обеспечил контейнеризацию сервиса (упаковка в docker).
+    - Провел рефакторинг по миграции/модернизации RmqClient на async/await + event/subscription архитектуру.
+
+#### [Lobster Lab](https://lobsterlab.io)
+- 2021--2022 Full-stack developer.
+    - PHP, JavaScript, MySQL, PrestaShop CMS.
+    - Французский интернет-магазин сантехники: [Livea](https://www.livea.fr).
+    - Работал над интеграцией веб-площадки с Google Analytics
+
+#### Coddy/Language Adventure/Логос
 - 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
 
 ## Проекты
