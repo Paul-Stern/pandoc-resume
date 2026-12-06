@@ -2,7 +2,7 @@
 title: "Павел Штерн — Backend developer"
 name: "Павел Геннадьевич Штерн"
 phone: "+7-980-661-68-42"
-lang: ru-RU
+# lang: ru-RU
 email: "barley31@ya.ru"
 date: "2026-11-16"
 # mainfont: "Source Serif 4"
