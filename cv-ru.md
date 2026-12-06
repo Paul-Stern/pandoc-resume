@@ -26,8 +26,6 @@ header-includes: |
 - **БД** Firebird, SQLite, SQL
 - **Языки** Английский C1/B2
 
-git, Go, C#, English, Docker/podman, RESTful API, RabbitMQ, async/await, Linux, Bash, SQL
-
 # Опыт
 - 2024--2026 Проекты:
     - Full-stack web app: Go, RESTful API client, HTTP-server, Go-templates, Bootstrap. 2024 г.
