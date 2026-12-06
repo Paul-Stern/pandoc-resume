@@ -20,6 +20,8 @@ header-includes: |
 
 ## Навыки
 
+- **Языки** Go, C#, Bash, SQL
+- **Backend** RESTful API, Docker/Podman, RabbitMQ
 git, Go, C#, English, Docker/podman, RESTful API, RabbitMQ, async/await, Linux, Bash, SQL
 
 # Опыт
