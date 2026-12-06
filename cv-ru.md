@@ -45,7 +45,3 @@ git, Go, C#, English, Docker/podman, RESTful API, RabbitMQ, async/await, Linux, 
 - [Gitly PR](https://github.com/vlang/gitly/pull/283)
 - [Rclone PR](https://github.com/rclone/rclone/pull/7479)
 - [GH: Authored by Me](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc)
-
-# Интересы
-
-Музыка, история, книги, математика.
