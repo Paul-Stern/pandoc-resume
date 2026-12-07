@@ -35,6 +35,7 @@ header-includes: |
     - Go, Echo framework (web), Firebird SQL, JSON.
     - Спроектировал интерфейс обмена данными с сервисом.
     - Создал пользовательские типы для локализации даты/времени при обработке JSON
+    - Добавил механизм авторизации на базе JWT Token
 
 #### Администрирование веб-сайта, веб-сервисов и СУБД:
 - Docker (Podman), PHP, Nginx, MySQL, RESTful API server, Firebird RDBMS. 2025--наст. время.
