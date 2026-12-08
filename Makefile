@@ -7,4 +7,4 @@ compile:
 	pandoc tmp.md --template=template.tex --pdf-engine=xelatex -o resume.pdf
 
 clean:
-	rm cv-ru.pdf
+	rm -f cv-ru.pdf
