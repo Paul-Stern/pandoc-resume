@@ -43,7 +43,7 @@ header-includes: |
 #### 2025--наст. время.
 - Администрирование веб-сайта, веб-сервисов и СУБД:
     - Docker (Podman), PHP, Nginx, MySQL, RESTful API server, Firebird RDBMS.
-    - Развернул проект из 4 docker-сервисов
+    - Развернул проект из 4 docker-сервисов (Docker Compose)
     - Подготовил кастомный Dockerfile для конфигурации PHP-сервера для проекта
     - Сконфигурировал Nginx-сервер в Docker
     - Подготовил TLS-сертификаты используя Let's Encrypt
