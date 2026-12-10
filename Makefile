@@ -1,5 +1,5 @@
-cv-ru.pdf:
-	pandoc cv-ru.md --template=template.tex --pdf-engine=xelatex -o $@
+cv-go-ru.pdf: cv-go-ru.md
+	pandoc $< --template=template.tex --pdf-engine=xelatex -o $@
 
 compile:
 	pandoc resume.md -s -c style.css --toc -o index.html
@@ -7,4 +7,4 @@ compile:
 	pandoc tmp.md --template=template.tex --pdf-engine=xelatex -o resume.pdf
 
 clean:
-	rm -f cv-ru.pdf
+	rm -f cv-go-ru.pdf
