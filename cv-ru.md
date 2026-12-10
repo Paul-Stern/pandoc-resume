@@ -9,6 +9,7 @@ date: "2026-11-16"
 location: "г. Ярославль, Россия"
 github: "Paul-Stern"
 gitflic: "barley31"
+telegram: "nightingale37"
 # documentclass: extarticle
 header-includes: |
   \usepackage{fontawesome5}
