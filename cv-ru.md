@@ -24,7 +24,7 @@ Backend-разработчик с коммерческим опытом на я�
 интеграционными тестами.
 Мигрировал коммерческий проект .NET Framework 4 на (кросс-платформенный) .NET 9 (core),
 упаковывал в Docker-контейнер,
-рефакторил RabbitMQ client с X на Y,
+рефакторил RabbitMQ client с v6.4 на v7.2
 модернизировал кодовую базу на async/await стек.
 Контрибьютил в Mattermost.
 Ищу позицию Backend-разработчика на Go или C#.
@@ -75,7 +75,7 @@ Backend-разработчик с коммерческим опытом на я�
 Итог: основной сервис стал кросс-платформенным.
     - Осуществил миграцию .NET Framework 4 (Windows) --> .NET (Core) 9 (cross-platform).
     - Обеспечил контейнеризацию сервиса (упаковка в docker).
-    - Провел рефакторинг по миграции/модернизации RmqClient на async/await + event/subscription архитектуру.
+    - Провел рефакторинг по миграции/модернизации RmqClient (v6.4 -> v7.2) на async/await + event/subscription архитектуру.
 
 #### [Lobster Lab](https://lobsterlab.io)
 - 2021--2022 Full-stack developer.
