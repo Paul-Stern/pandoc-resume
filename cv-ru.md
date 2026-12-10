@@ -86,11 +86,6 @@ Backend-разработчик с коммерческим опытом на я�
 #### Coddy/Language Adventure/Логос
 - 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
 
-# Квалификация
-- 2026--наст. время. АНО «Школа 21».
-- 2026 г. Повышение квалификации. «Основы системного программирования на языке Си в ОС Linux». ФГБОУ ВО «ЯГТУ»
-- 2022 г. Бакалавр. ЯГПУ им.&nbsp;К.&nbsp;Д.&nbsp;Ушинского
-
 # Open-source
 - Mattermost: [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp) Серия PR по местной миграции на Generics
     - [PR #1](https://github.com/mattermost/mattermost/pull/25320)
@@ -99,3 +94,8 @@ Backend-разработчик с коммерческим опытом на я�
 - [Gitly PR](https://github.com/vlang/gitly/pull/283)
 - [Rclone PR](https://github.com/rclone/rclone/pull/7479)
 - [GH: Authored by Me](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc)
+
+# Квалификация
+- 2026--наст. время. АНО «Школа 21».
+- 2026 г. Повышение квалификации. «Основы системного программирования на языке Си в ОС Linux». ФГБОУ ВО «ЯГТУ»
+- 2022 г. Бакалавр. ЯГПУ им.&nbsp;К.&nbsp;Д.&nbsp;Ушинского
