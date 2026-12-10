@@ -91,7 +91,7 @@ Backend-разработчик с коммерческим опытом на я�
 - 2022 г. Бакалавр. ЯГПУ им.&nbsp;К.&nbsp;Д.&nbsp;Ушинского
 
 # Open-source
-- Mattermost: [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp) Серия PR по миграции на Generics
+- Mattermost: [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp) Серия PR по местной миграции на Generics
     - [PR #1](https://github.com/mattermost/mattermost/pull/25320)
     - [PR #2](https://github.com/mattermost/mattermost/pull/25338)
     - и т.д.
