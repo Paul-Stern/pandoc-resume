@@ -68,7 +68,6 @@ $endif$
 \newcommand{\www}{\includegraphics[height=.85em]{cv/www.png}}
 \newcommand{\email}{\includegraphics[height=.85em]{cv/email.png}}
 
-
 % Custom section spacing and formatting
 \titleformat{\part}{\Huge\scshape\filcenter}{}{1em}{}
 \titleformat{\section}{\Large\bf\raggedright}{}{1em}{}[{\titlerule[2pt]}]
@@ -405,6 +404,18 @@ $if(logo)$
 $endif$
 $endif$
 
+\newcommand{\contacts}{
+	\faEnvelope\ \href{mailto:$email$}{$email$}\quad
+	\faPhone\ $phone$\quad
+	\faMapMarker*\ $location$\quad
+	$if(telegram)$\faTelegramPlane\ \href{https://t.me/$telegram$}{t.me/$telegram$}\quad$endif$
+	%% \par
+	$if(github)$\faGithub\ \href{https://github.com/$github$}{github.com/$github$}\quad$endif$
+	$if(gitflic)$\faGit\ \href{https://gitflic.ru/user/$gitflic$}{gitflic.ru/user/$gitflic$}\quad$endif$
+}
+
+
+
 \begin{document}
 $if(title)$
 $if(beamer)$
@@ -444,12 +455,7 @@ $endif$
 $if(lof)$
 \listoffigures
 $endif$
-\faEnvelope\ \href{mailto:$email$}{$email$}\quad
-\faPhone\ $phone$\quad
-\faMapMarker*\ $location$\quad
-$if(telegram)$\faTelegramPlane\ \href{https://t.me/$telegram$}{t.me/$telegram$}\quad$endif$
-$if(github)$\faGithub\ \href{https://github.com/$github$}{github.com/$github$}\quad$endif$
-$if(gitflic)$\faGit\ \href{https://gitflic.ru/user/$gitflic$}{gitflic.ru/user/$gitflic$}\quad$endif$
+\contacts
 
 $body$
 
