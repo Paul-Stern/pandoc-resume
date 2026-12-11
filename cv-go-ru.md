@@ -66,9 +66,11 @@ Backend-разработчик с коммерческим опытом на я�
 
 #### 2024 г.
 - Full-stack web app:
-    - Go, RESTful API client, Echo, Go-templates, Bootstrap 5.3.
-    - Разделил проект на пакеты
+    - Go, RESTful API client, net/http, Go-templates, JavaScript, net/smtp, Bootstrap 5.3.
     - Составил шаблоны web-страниц и их обработчики
+    - Обеспечил динамичность страниц на стороне клиента (JavaScript)
+    - Реализовал рассылку сообщений по электронной почте (net/smtp)
+    - Подготовил рецепты кросс-платформенной сборки (GNU make)
 
 ## 
 
