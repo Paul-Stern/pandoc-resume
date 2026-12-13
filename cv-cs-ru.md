@@ -35,13 +35,33 @@ Backend-разработчик с коммерческим опытом на я�
 
 ## Навыки
 
-- **Языки** Go, C#, Bash, SQL, PHP
-- **Backend** RESTful API, Echo, RabbitMQ, .NET, async/await, event/subscription
+- **Языки** C#, Go, Bash, SQL, PHP
+- **Backend** RabbitMQ, .NET, async/await, event/subscription, RESTful API, Echo
 - **Инфраструктура** Linux, Git, Docker/Podman, Nginx
 - **БД** Firebird, SQLite, SQL
 - **Языки** Английский C1/B2
 
 # Опыт
+
+## 
+
+#### [Prime Technology](https://primetech.lv/)
+- 2025--2026 Back-end developer.
+    - .NET, C#, RabbitMQ. Интегратор сообщений.
+    - Цель: снижение затрат на вычисления путем миграции с Windows на Linux/Docker.
+Итог: основной сервис стал кросс-платформенным.
+    - Осуществил миграцию .NET Framework 4 (Windows) --> .NET (Core) 9 (cross-platform).
+    - Обеспечил контейнеризацию сервиса (упаковка в docker).
+    - Провел рефакторинг по миграции/модернизации RmqClient (v6.4 -> v7.2) на async/await + event/subscription архитектуру.
+
+#### [Lobster Lab](https://lobsterlab.io)
+- 2021--2022 Full-stack developer.
+    - PHP, JavaScript, MySQL, PrestaShop CMS.
+    - Поддержка и доработка французского интернет-магазина сантехники.
+    - Работал над интеграцией веб-площадки с Google Analytics.
+
+#### Coddy/Language Adventure/Логос
+- 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
 
 ## Проекты
 
@@ -71,26 +91,6 @@ Backend-разработчик с коммерческим опытом на я�
     - Обеспечил динамичность страниц на стороне клиента (JavaScript)
     - Реализовал рассылку сообщений по электронной почте (net/smtp)
     - Подготовил рецепты кросс-платформенной сборки (GNU make)
-
-## 
-
-#### [Prime Technology](https://primetech.lv/)
-- 2025--2026 Back-end developer.
-    - .NET, C#, RabbitMQ. Интегратор сообщений.
-    - Цель: снижение затрат на вычисления путем миграции с Windows на Linux/Docker.
-Итог: основной сервис стал кросс-платформенным.
-    - Осуществил миграцию .NET Framework 4 (Windows) --> .NET (Core) 9 (cross-platform).
-    - Обеспечил контейнеризацию сервиса (упаковка в docker).
-    - Провел рефакторинг по миграции/модернизации RmqClient (v6.4 -> v7.2) на async/await + event/subscription архитектуру.
-
-#### [Lobster Lab](https://lobsterlab.io)
-- 2021--2022 Full-stack developer.
-    - PHP, JavaScript, MySQL, PrestaShop CMS.
-    - Поддержка и доработка французского интернет-магазина сантехники.
-    - Работал над интеграцией веб-площадки с Google Analytics.
-
-#### Coddy/Language Adventure/Логос
-- 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
 
 # Open-source
 
