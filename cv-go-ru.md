@@ -94,8 +94,8 @@ Backend-разработчик с коммерческим опытом на я�
 
 # Open-source
 - Mattermost: [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp) Серия PR по местной миграции на Generics
-    - [PR #1](https://github.com/mattermost/mattermost/pull/25320)
-    - [PR #2](https://github.com/mattermost/mattermost/pull/25338)
+    - [PR #25320](https://github.com/mattermost/mattermost/pull/25320)
+    - [PR #25338](https://github.com/mattermost/mattermost/pull/25338)
     - и т.д.
 
 #### [Gitly](https://github.com/gitlylabs/gitly)
