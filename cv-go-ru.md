@@ -93,10 +93,12 @@ Backend-разработчик с коммерческим опытом на я�
 - 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
 
 # Open-source
-- Mattermost: [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp) Серия PR по местной миграции на Generics
+
+#### Mattermost:
+- Серия PR по местной миграции на Generics
     - [PR #25320](https://github.com/mattermost/mattermost/pull/25320)
     - [PR #25338](https://github.com/mattermost/mattermost/pull/25338)
-    - и т.д.
+- [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp)
 
 #### [Gitly](https://github.com/gitlylabs/gitly)
 - Git-хостинг сервис. V (развивающийся ЯП), GitHub Actions, libgit.v (V-обертка для git-библиотеки)
