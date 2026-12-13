@@ -92,7 +92,7 @@ Backend-разработчик с коммерческим опытом на я�
 #### Coddy/Language Adventure/Логос
 - 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
 
-# Open-source
+## Open-source
 
 #### Mattermost:
 - Платформа для корпоративной коммуникации и интеграции ИТ-сервисов (Slack-like): Go, TypeScript
@@ -106,7 +106,7 @@ Backend-разработчик с коммерческим опытом на я�
     - [PR #279](https://github.com/vlang/gitly/pull/279) Исправление сборки на Windows (GitHub Actions workflow)
     - [PR #278](https://github.com/gitlylabs/gitly/pull/278) Скорректировал интеграционный тест сервиса
 
-#### Прочее: [GitHub PRs](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc) Authored by Me
+#### Прочее: [GitHub PRs](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc) Authored by me
 
 # Квалификация
 - 2026--наст. время. АНО «Школа 21».
