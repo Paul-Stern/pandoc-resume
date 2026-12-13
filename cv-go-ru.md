@@ -86,8 +86,8 @@ Backend-разработчик с коммерческим опытом на я�
 #### [Lobster Lab](https://lobsterlab.io)
 - 2021--2022 Full-stack developer.
     - PHP, JavaScript, MySQL, PrestaShop CMS.
-    - Французский интернет-магазин сантехники: [Livea](https://www.livea.fr).
-    - Работал над интеграцией веб-площадки с Google Analytics
+    - Поддержка и доработка французского интернет-магазина сантехники.
+    - Работал над интеграцией веб-площадки с Google Analytics.
 
 #### Coddy/Language Adventure/Логос
 - 2017--2025 Преподавание в сфере ИТ и английского языка: JavaScript, Python, этичный хакинг, английский.
@@ -97,8 +97,12 @@ Backend-разработчик с коммерческим опытом на я�
     - [PR #1](https://github.com/mattermost/mattermost/pull/25320)
     - [PR #2](https://github.com/mattermost/mattermost/pull/25338)
     - и т.д.
-- [Gitly PR](https://github.com/vlang/gitly/pull/283)
-- [Rclone PR](https://github.com/rclone/rclone/pull/7479)
+
+#### [Gitly](https://github.com/gitlylabs/gitly)
+- Git-хостинг сервис. V (развивающийся ЯП), GitHub Actions, libgit.v (V-обертка для git-библиотеки)
+    - [PR #279](https://github.com/vlang/gitly/pull/279) Исправление сборки на Windows (GitHub Actions workflow)
+    - [PR #278](https://github.com/gitlylabs/gitly/pull/278) Скорректировал интеграционный тест сервиса
+
 - [GH: Authored by Me](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc)
 
 # Квалификация
