@@ -95,7 +95,8 @@ Backend-разработчик с коммерческим опытом на я�
 # Open-source
 
 #### Mattermost:
-- Серия PR по местной миграции на Generics
+- Платформа для корпоративной коммуникации и интеграции ИТ-сервисов (Slack-like): Go, TypeScript
+    - Серия PRs по местной миграции на Generics (обобщенные типы)
     - [PR #25320](https://github.com/mattermost/mattermost/pull/25320)
     - [PR #25338](https://github.com/mattermost/mattermost/pull/25338)
 - [MVP January 2024](https://docs.mattermost.com/developers/contribute/more-info/mvp)
@@ -105,7 +106,7 @@ Backend-разработчик с коммерческим опытом на я�
     - [PR #279](https://github.com/vlang/gitly/pull/279) Исправление сборки на Windows (GitHub Actions workflow)
     - [PR #278](https://github.com/gitlylabs/gitly/pull/278) Скорректировал интеграционный тест сервиса
 
-- [GH: Authored by Me](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc)
+#### Прочее: [GitHub PRs](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc) Authored by Me
 
 # Квалификация
 - 2026--наст. время. АНО «Школа 21».
