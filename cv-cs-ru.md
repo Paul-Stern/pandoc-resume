@@ -106,7 +106,7 @@ Backend-разработчик с коммерческим опытом на я�
     - [PR #279](https://github.com/vlang/gitly/pull/279) Исправление сборки на Windows (GitHub Actions workflow)
     - [PR #278](https://github.com/gitlylabs/gitly/pull/278) Скорректировал интеграционный тест сервиса
 
-#### Прочее: [GitHub PRs](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc) Authored by Me
+#### Прочее: [GitHub PRs](https://github.com/pulls/authored?q=is%3Apr+author%3A%40Paul-Stern+state%3Aclosed+archived%3Afalse+sort%3Aupdated-desc) Authored by me
 
 # Квалификация
 - 2026--наст. время. АНО «Школа 21».
